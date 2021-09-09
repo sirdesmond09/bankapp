@@ -1,6 +1,8 @@
 import ast
 import random
 
+import utils.transport
+import utils.session
 customers = open('customers.txt', 'a')
 staff_file = open('staff.txt', 'a')
 
@@ -61,7 +63,7 @@ if choice == '1':
                     print(f"Please save account number!")
                     
                 elif choice == '2':
-                    account_number = int(input('Please enter account number\n>_ '))
+                    account_number = int(input('Please enter account number:\n>'))
                     with open('customers.txt') as file_object: 
                         lines = file_object.readlines() 
                     
